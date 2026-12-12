@@ -21,7 +21,6 @@ describe("configManager", () => {
     expect(getConfig("dynamicFunctionIcons")).toBe(true)
     expect(getConfig("subfolderIcons")).toBe(true)
     expect(getConfig("hideFolderArrows")).toBe(false)
-    expect(getConfig("tooManyFilesWarningDismissed")).toBe(false)
     expect(getConfig("debug")).toBe(false)
   })
 

@@ -2,6 +2,9 @@
 
 All notable changes to the "mc-dp-icons" extension will be documented in this file.
 
+## [5.0.1] - Hotfix (2026-12-13)
+- The `Don't show again` button on the `Too many files in subsubfolders` warning now actually dismisses it. The click used to be saved through an undeclared configuration key, which VS Code rejects, and the rejection was swallowed silently - so the warning kept coming back on every theme update. Both prompts now persist their dismissal through the extension's own state instead of the settings.
+
 ## [5.0.0] - Deep Dive Update (2026-08-08)
 ### The total amount of icons now is 418, and 95 of them are christmas variants
 ### Added
